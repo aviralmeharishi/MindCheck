@@ -1,8 +1,8 @@
 <div align="center">
 
-# 🧠 Are You Depressed? AI Knows!
+# 🧠 MindCheck
 
-**Answer 13 everyday questions, get a depression-risk estimate and gentle self-care tips in English and Hindi.**
+**A depression-risk screener. Answer 13 everyday questions, get a depression-risk estimate and gentle self-care tips in English and Hindi.**
 
 ### 🚀 [**Open the live app**](https://are-you-depressed.streamlit.app/)
 
