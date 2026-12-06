@@ -2,7 +2,7 @@
 
 # 🧠 MindCheck
 
-**A depression-risk screener. Answer 13 everyday questions, get a depression-risk estimate and gentle self-care tips in English and Hindi.**
+**Answer 13 everyday questions and see your depression risk, with gentle self-care tips in English and Hindi.**
 
 ### 🚀 [**Open the live app**](https://are-you-depressed.streamlit.app/)
 
