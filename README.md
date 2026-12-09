@@ -4,7 +4,7 @@
 
 **Answer 13 everyday questions and see your depression risk, with gentle self-care tips in English and Hindi.**
 
-### 🚀 [**Open the live app**](https://are-you-depressed.streamlit.app/)
+### 🚀 [**Open the live app**](https://mindcheck-whxhq4grx9xlzqpgfze8ku.streamlit.app/)
 
 <sub>Free hosting puts the app to sleep when nobody uses it. If you see a "Zzzz" page, click the button and it is back in about a minute.</sub>
 
